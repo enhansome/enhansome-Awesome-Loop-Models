@@ -222,7 +222,7 @@
         {
           "node_type": "item",
           "title": "🌟 Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach",
-          "description": "NeurIPS 2025 prelude-core-coda arXiv · Code ★1,001 · HF",
+          "description": "NeurIPS 2025 prelude-core-coda arXiv · Code ★1,003 · HF",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -235,7 +235,7 @@
             "open_issues": 1,
             "owner": "seal-rg",
             "repo": "recurrent-pretraining",
-            "stars": 1001,
+            "stars": 1003,
             "topics": [
               "llms",
               "pretraining",
@@ -248,7 +248,7 @@
         {
           "node_type": "item",
           "title": "Hierarchical Reasoning Model",
-          "description": "2025 hierarchical arXiv · Code ★12,674",
+          "description": "2025 hierarchical arXiv · Code ★12,673",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -302,7 +302,7 @@
         {
           "node_type": "item",
           "title": "Less is More: Recursive Reasoning with Tiny Networks",
-          "description": "2025 hierarchical arXiv · Code ★6,542",
+          "description": "2025 hierarchical arXiv · Code ★6,540",
           "children": [],
           "repo_info": {
             "archived": true,
@@ -315,7 +315,7 @@
             "open_issues": 40,
             "owner": "SamsungSAILMontreal",
             "repo": "TinyRecursiveModels",
-            "stars": 6542,
+            "stars": 6541,
             "topics": []
           },
           "first_seen": "2026-10-13T03:05:22.404Z"
@@ -349,108 +349,87 @@
       "items": [
         {
           "node_type": "item",
-          "title": "arXiv · Code ★6",
-          "description": "HF · Project Distill to Loop: Turning Pretrained Diffusion Transformers into Looped Models with Adjustable Depth §5.3",
+          "title": "arXiv · Code ★10",
+          "description": "Looped Models are Fast Multi-Token Predictors §7.3",
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "Official Repo for Paper Distill to Loop: Turning Pretrained Diffusion Transformers into Looped Models with Adjustable Depth",
+            "description": "[Preprint] Looped Models are Fast Multi-Token Predictors",
             "homepage": null,
-            "id": 1468005175,
+            "id": 1471461514,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-25T20:06:22Z",
-            "open_issues": 2,
-            "owner": "WinterCCC",
-            "repo": "Distill-to-Loop",
-            "stars": 6,
+            "last_commit": "2026-11-26T08:33:03Z",
+            "open_issues": 0,
+            "owner": "MisakiTaro0414",
+            "repo": "floodgates",
+            "stars": 11,
             "topics": []
           },
-          "first_seen": "2026-11-27T04:21:12.924Z"
+          "first_seen": "2026-11-29T03:07:24.585Z"
         },
         {
           "node_type": "item",
-          "title": "arXiv · Code ★15",
-          "description": "Project LoopDVR: Looped Transformer for Efficient Dense Visual Recognition §9.2",
+          "title": "arXiv · Code ★99",
+          "description": "HF · Project LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts? §8.3",
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "Looped Transformer for Efficient Dense Visual Recognition",
-            "homepage": "https://siruuui.github.io/LoopDVR/",
-            "id": 1463843103,
+            "description": "Let all agents explore in one space. Open PyTorch infrastructure for looped mixture-of-experts (MoE) language models, with every study and run a public issue. Code and 17 models of the paper \"LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?\"",
+            "homepage": "https://datamllab.github.io/LoopTitan/",
+            "id": 1435407155,
             "language": "Python",
-            "license": "Apache-2.0",
-            "last_commit": "2026-11-25T03:21:37Z",
-            "open_issues": 2,
-            "owner": "Intellindust-AI-Lab",
-            "repo": "LoopDVR",
-            "stars": 15,
+            "license": "MIT",
+            "last_commit": "2026-11-27T12:14:56Z",
+            "open_issues": 6,
+            "owner": "datamllab",
+            "repo": "LoopTitan",
+            "stars": 107,
             "topics": [
-              "computer-vision",
-              "detr",
-              "edge-ai",
-              "instance-segmentation",
-              "loop-transformer",
-              "object-detection",
-              "pose-estimation",
-              "real-time-instance-segmentation",
-              "real-time-object-detection",
-              "real-time-pose-estimation",
-              "yolo"
+              "ai-agents",
+              "deep-learning",
+              "language-model",
+              "large-language-models",
+              "latent-reasoning",
+              "llm",
+              "llm-training",
+              "looped-transformer",
+              "looped-transformers",
+              "mixture-of-experts",
+              "moe",
+              "muon-optimizer",
+              "parameter-sharing",
+              "pretraining",
+              "pytorch",
+              "recurrent-depth",
+              "reproducible-research",
+              "test-time-compute",
+              "torchtitan",
+              "universal-transformer"
             ]
           },
-          "first_seen": "2026-11-27T04:21:12.924Z"
+          "first_seen": "2026-11-29T03:07:24.585Z"
         },
         {
           "node_type": "item",
-          "title": "arXiv · Code",
-          "description": "How to build and train your recurrent-depth model: A fixed-point perspective §5.1",
+          "title": "arXiv · Code ★111",
+          "description": "Mixture-of-Loops Transformer §4.3",
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": null,
-            "homepage": "https://arxiv.org/abs/2611.31513",
-            "id": 1470332245,
+            "description": "Mixture-of-Loops Transformer",
+            "homepage": null,
+            "id": 1472303089,
             "language": "Python",
             "license": null,
-            "last_commit": "2026-11-25T09:17:49Z",
+            "last_commit": "2026-11-25T20:26:57Z",
             "open_issues": 0,
-            "owner": "tmpethick",
-            "repo": "sparrow",
-            "stars": 0,
+            "owner": "hustvl",
+            "repo": "MoLT",
+            "stars": 117,
             "topics": []
           },
-          "first_seen": "2026-11-27T04:21:12.924Z"
-        },
-        {
-          "node_type": "item",
-          "title": "arXiv · Code ★49",
-          "description": "Project DyLoMo-DiT: Dynamic Looped Mixture-of-Experts Diffusion Transformers §4.6",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Official implementation of DyLoMo-DiT: Dynamic Looped Mixture-of-Experts Diffusion Transformers",
-            "homepage": "https://oneboxcream.github.io/DyLoMo-DiT/",
-            "id": 1462664548,
-            "language": "Python",
-            "license": "Apache-2.0",
-            "last_commit": "2026-11-28T02:31:16Z",
-            "open_issues": 3,
-            "owner": "OneBoxCream",
-            "repo": "DyLoMo-DiT",
-            "stars": 53,
-            "topics": [
-              "diffusion-models",
-              "diffusion-transformer",
-              "generative-models",
-              "image-generation",
-              "imagenet",
-              "mixture-of-experts",
-              "pytorch",
-              "text-to-image"
-            ]
-          },
-          "first_seen": "2026-11-25T04:57:07.605Z"
+          "first_seen": "2026-11-29T03:07:24.585Z"
         }
       ],
       "title": "🆕 Latest additions"
@@ -461,7 +440,7 @@
         {
           "node_type": "item",
           "title": "ALBERT: A Lite BERT for Self-supervised Learning of Language Representations",
-          "description": "ICLR 2020 8,843 arXiv · Code ★3,276",
+          "description": "ICLR 2020 8,865 arXiv · Code ★3,276",
           "children": [],
           "repo_info": {
             "archived": true,
@@ -482,7 +461,7 @@
         {
           "node_type": "item",
           "title": "RAFT: Recurrent All-Pairs Field Transforms for Optical Flow",
-          "description": "ECCV 2020 4,987 arXiv · Code ★4,131",
+          "description": "ECCV 2020 5,002 arXiv · Code ★4,131",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -530,7 +509,7 @@
         {
           "node_type": "item",
           "title": "Deep Equilibrium Models",
-          "description": "NeurIPS 2019 1,120 arXiv · Code ★815",
+          "description": "NeurIPS 2019 1,122 arXiv · Code ★815",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -551,7 +530,7 @@
         {
           "node_type": "item",
           "title": "🌟 Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach",
-          "description": "NeurIPS 2025 636 arXiv · Code ★1,001 · HF",
+          "description": "NeurIPS 2025 638 arXiv · Code ★1,003 · HF",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -564,7 +543,7 @@
             "open_issues": 1,
             "owner": "seal-rg",
             "repo": "recurrent-pretraining",
-            "stars": 1001,
+            "stars": 1003,
             "topics": [
               "llms",
               "pretraining",
@@ -671,7 +650,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T04:01:43.503Z",
+    "last_updated": "2026-11-29T03:07:24.585Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of papers and selected technical blogs on Loop Models.",
@@ -679,8 +658,8 @@
       "id": 1219975226,
       "language": "Python",
       "license": "MIT",
-      "last_commit": "2026-11-28T02:08:08Z",
-      "open_issues": 2,
+      "last_commit": "2026-11-28T16:44:09Z",
+      "open_issues": 0,
       "owner": "huskydoge",
       "repo": "Awesome-Loop-Models",
       "stars": 509,
@@ -695,7 +674,7 @@
         "research-tool"
       ]
     },
-    "original_repository_sha": "5a2c441459da9f751d3de4b1e0ec0d4a612e4646",
+    "original_repository_sha": "57488539362f6014670dbcfe323e8bde9851e266",
     "enhanced_repository": "enhansome/enhansome-Awesome-Loop-Models",
     "enhanced_repository_description": null,
     "title": "Awesome Loop Models with stars"
