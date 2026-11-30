@@ -88,7 +88,7 @@
             "open_issues": 77,
             "owner": "princeton-vl",
             "repo": "RAFT",
-            "stars": 4131,
+            "stars": 4130,
             "topics": []
           },
           "first_seen": "2026-09-30T01:21:53.537Z"
@@ -287,7 +287,7 @@
             "open_issues": 0,
             "owner": "raymin0223",
             "repo": "mixture_of_recursions",
-            "stars": 652,
+            "stars": 653,
             "topics": [
               "adaptive-computation",
               "early-exiting",
@@ -302,7 +302,7 @@
         {
           "node_type": "item",
           "title": "Less is More: Recursive Reasoning with Tiny Networks",
-          "description": "2025 hierarchical arXiv · Code ★6,540",
+          "description": "2025 hierarchical arXiv · Code ★6,541",
           "children": [],
           "repo_info": {
             "archived": true,
@@ -349,7 +349,7 @@
       "items": [
         {
           "node_type": "item",
-          "title": "arXiv · Code ★10",
+          "title": "arXiv · Code ★14",
           "description": "Looped Models are Fast Multi-Token Predictors §7.3",
           "children": [],
           "repo_info": {
@@ -363,14 +363,14 @@
             "open_issues": 0,
             "owner": "MisakiTaro0414",
             "repo": "floodgates",
-            "stars": 11,
+            "stars": 24,
             "topics": []
           },
           "first_seen": "2026-11-29T03:07:24.585Z"
         },
         {
           "node_type": "item",
-          "title": "arXiv · Code ★99",
+          "title": "arXiv · Code ★119",
           "description": "HF · Project LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts? §8.3",
           "children": [],
           "repo_info": {
@@ -384,7 +384,7 @@
             "open_issues": 6,
             "owner": "datamllab",
             "repo": "LoopTitan",
-            "stars": 107,
+            "stars": 130,
             "topics": [
               "ai-agents",
               "deep-learning",
@@ -412,7 +412,7 @@
         },
         {
           "node_type": "item",
-          "title": "arXiv · Code ★111",
+          "title": "arXiv · Code ★122",
           "description": "Mixture-of-Loops Transformer §4.3",
           "children": [],
           "repo_info": {
@@ -426,7 +426,7 @@
             "open_issues": 0,
             "owner": "hustvl",
             "repo": "MoLT",
-            "stars": 117,
+            "stars": 133,
             "topics": []
           },
           "first_seen": "2026-11-29T03:07:24.585Z"
@@ -440,7 +440,7 @@
         {
           "node_type": "item",
           "title": "ALBERT: A Lite BERT for Self-supervised Learning of Language Representations",
-          "description": "ICLR 2020 8,865 arXiv · Code ★3,276",
+          "description": "ICLR 2020 8,872 arXiv · Code ★3,276",
           "children": [],
           "repo_info": {
             "archived": true,
@@ -461,7 +461,7 @@
         {
           "node_type": "item",
           "title": "RAFT: Recurrent All-Pairs Field Transforms for Optical Flow",
-          "description": "ECCV 2020 5,002 arXiv · Code ★4,131",
+          "description": "ECCV 2020 5,012 arXiv · Code ★4,131",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -474,7 +474,7 @@
             "open_issues": 77,
             "owner": "princeton-vl",
             "repo": "RAFT",
-            "stars": 4131,
+            "stars": 4130,
             "topics": []
           },
           "first_seen": "2026-09-30T01:21:53.537Z"
@@ -650,7 +650,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T03:07:24.585Z",
+    "last_updated": "2026-11-30T03:35:24.627Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of papers and selected technical blogs on Loop Models.",
@@ -658,11 +658,11 @@
       "id": 1219975226,
       "language": "Python",
       "license": "MIT",
-      "last_commit": "2026-11-28T16:44:09Z",
+      "last_commit": "2026-11-29T14:34:27Z",
       "open_issues": 0,
       "owner": "huskydoge",
       "repo": "Awesome-Loop-Models",
-      "stars": 509,
+      "stars": 510,
       "topics": [
         "attractors",
         "awesome-list",
@@ -674,7 +674,7 @@
         "research-tool"
       ]
     },
-    "original_repository_sha": "57488539362f6014670dbcfe323e8bde9851e266",
+    "original_repository_sha": "a3c1e8556a6e9f0d1278b6ea6d32fd75972c75b5",
     "enhanced_repository": "enhansome/enhansome-Awesome-Loop-Models",
     "enhanced_repository_description": null,
     "title": "Awesome Loop Models with stars"
