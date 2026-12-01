@@ -6,7 +6,7 @@
         {
           "node_type": "item",
           "title": "Universal Transformers",
-          "description": "ICLR 2019 whole-stack arXiv · Code ★17,474",
+          "description": "ICLR 2019 whole-stack arXiv · Code ★17,475",
           "children": [],
           "repo_info": {
             "archived": true,
@@ -19,7 +19,7 @@
             "open_issues": 589,
             "owner": "tensorflow",
             "repo": "tensor2tensor",
-            "stars": 17474,
+            "stars": 17475,
             "topics": [
               "deep-learning",
               "machine-learning",
@@ -75,7 +75,7 @@
         {
           "node_type": "item",
           "title": "RAFT: Recurrent All-Pairs Field Transforms for Optical Flow",
-          "description": "ECCV 2020 partial arXiv · Code ★4,131",
+          "description": "ECCV 2020 partial arXiv · Code ★4,129",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -222,7 +222,7 @@
         {
           "node_type": "item",
           "title": "🌟 Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach",
-          "description": "NeurIPS 2025 prelude-core-coda arXiv · Code ★1,003 · HF",
+          "description": "NeurIPS 2025 prelude-core-coda arXiv · Code ★1,006 · HF",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -235,7 +235,7 @@
             "open_issues": 1,
             "owner": "seal-rg",
             "repo": "recurrent-pretraining",
-            "stars": 1003,
+            "stars": 1006,
             "topics": [
               "llms",
               "pretraining",
@@ -274,7 +274,7 @@
         {
           "node_type": "item",
           "title": "Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive Token-Level Computation",
-          "description": "NeurIPS 2025 whole-stack arXiv · Code ★652",
+          "description": "NeurIPS 2025 whole-stack arXiv · Code ★653",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -302,7 +302,7 @@
         {
           "node_type": "item",
           "title": "Less is More: Recursive Reasoning with Tiny Networks",
-          "description": "2025 hierarchical arXiv · Code ★6,541",
+          "description": "2025 hierarchical arXiv · Code ★6,540",
           "children": [],
           "repo_info": {
             "archived": true,
@@ -315,7 +315,7 @@
             "open_issues": 40,
             "owner": "SamsungSAILMontreal",
             "repo": "TinyRecursiveModels",
-            "stars": 6541,
+            "stars": 6540,
             "topics": []
           },
           "first_seen": "2026-10-13T03:05:22.404Z"
@@ -345,102 +345,12 @@
       "title": "🌟 Start here"
     },
     {
-      "description": "A daily watch adds new arXiv papers. The browser has every paper and each day's briefing.",
-      "items": [
-        {
-          "node_type": "item",
-          "title": "arXiv · Code ★14",
-          "description": "Looped Models are Fast Multi-Token Predictors §7.3",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "[Preprint] Looped Models are Fast Multi-Token Predictors",
-            "homepage": null,
-            "id": 1471461514,
-            "language": "Python",
-            "license": "Apache-2.0",
-            "last_commit": "2026-11-26T08:33:03Z",
-            "open_issues": 0,
-            "owner": "MisakiTaro0414",
-            "repo": "floodgates",
-            "stars": 24,
-            "topics": []
-          },
-          "first_seen": "2026-11-29T03:07:24.585Z"
-        },
-        {
-          "node_type": "item",
-          "title": "arXiv · Code ★119",
-          "description": "HF · Project LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts? §8.3",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Let all agents explore in one space. Open PyTorch infrastructure for looped mixture-of-experts (MoE) language models, with every study and run a public issue. Code and 17 models of the paper \"LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?\"",
-            "homepage": "https://datamllab.github.io/LoopTitan/",
-            "id": 1435407155,
-            "language": "Python",
-            "license": "MIT",
-            "last_commit": "2026-11-27T12:14:56Z",
-            "open_issues": 6,
-            "owner": "datamllab",
-            "repo": "LoopTitan",
-            "stars": 130,
-            "topics": [
-              "ai-agents",
-              "deep-learning",
-              "language-model",
-              "large-language-models",
-              "latent-reasoning",
-              "llm",
-              "llm-training",
-              "looped-transformer",
-              "looped-transformers",
-              "mixture-of-experts",
-              "moe",
-              "muon-optimizer",
-              "parameter-sharing",
-              "pretraining",
-              "pytorch",
-              "recurrent-depth",
-              "reproducible-research",
-              "test-time-compute",
-              "torchtitan",
-              "universal-transformer"
-            ]
-          },
-          "first_seen": "2026-11-29T03:07:24.585Z"
-        },
-        {
-          "node_type": "item",
-          "title": "arXiv · Code ★122",
-          "description": "Mixture-of-Loops Transformer §4.3",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Mixture-of-Loops Transformer",
-            "homepage": null,
-            "id": 1472303089,
-            "language": "Python",
-            "license": null,
-            "last_commit": "2026-11-25T20:26:57Z",
-            "open_issues": 0,
-            "owner": "hustvl",
-            "repo": "MoLT",
-            "stars": 133,
-            "topics": []
-          },
-          "first_seen": "2026-11-29T03:07:24.585Z"
-        }
-      ],
-      "title": "🆕 Latest additions"
-    },
-    {
       "description": null,
       "items": [
         {
           "node_type": "item",
           "title": "ALBERT: A Lite BERT for Self-supervised Learning of Language Representations",
-          "description": "ICLR 2020 8,872 arXiv · Code ★3,276",
+          "description": "ICLR 2020 9,034 arXiv · Code ★3,276",
           "children": [],
           "repo_info": {
             "archived": true,
@@ -461,7 +371,7 @@
         {
           "node_type": "item",
           "title": "RAFT: Recurrent All-Pairs Field Transforms for Optical Flow",
-          "description": "ECCV 2020 5,012 arXiv · Code ★4,131",
+          "description": "ECCV 2020 5,021 arXiv · Code ★4,129",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -482,7 +392,7 @@
         {
           "node_type": "item",
           "title": "Universal Transformers",
-          "description": "ICLR 2019 1,273 arXiv · Code ★17,474",
+          "description": "ICLR 2019 1,279 arXiv · Code ★17,475",
           "children": [],
           "repo_info": {
             "archived": true,
@@ -495,7 +405,7 @@
             "open_issues": 589,
             "owner": "tensorflow",
             "repo": "tensor2tensor",
-            "stars": 17474,
+            "stars": 17475,
             "topics": [
               "deep-learning",
               "machine-learning",
@@ -509,7 +419,7 @@
         {
           "node_type": "item",
           "title": "Deep Equilibrium Models",
-          "description": "NeurIPS 2019 1,122 arXiv · Code ★815",
+          "description": "NeurIPS 2019 1,125 arXiv · Code ★815",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -530,7 +440,7 @@
         {
           "node_type": "item",
           "title": "🌟 Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach",
-          "description": "NeurIPS 2025 638 arXiv · Code ★1,003 · HF",
+          "description": "NeurIPS 2025 640 arXiv · Code ★1,006 · HF",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -543,7 +453,7 @@
             "open_issues": 1,
             "owner": "seal-rg",
             "repo": "recurrent-pretraining",
-            "stars": 1003,
+            "stars": 1006,
             "topics": [
               "llms",
               "pretraining",
@@ -556,7 +466,7 @@
         {
           "node_type": "item",
           "title": "Neural GPUs Learn Algorithms",
-          "description": "ICLR 2016 415 arXiv · Code ★144",
+          "description": "ICLR 2016 418 arXiv · Code ★144",
           "children": [],
           "repo_info": {
             "archived": true,
@@ -619,7 +529,7 @@
             "open_issues": 4,
             "owner": "dnhkng",
             "repo": "RYS",
-            "stars": 91,
+            "stars": 90,
             "topics": []
           },
           "first_seen": "2026-11-17T04:39:26.910Z"
@@ -650,7 +560,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T03:35:24.627Z",
+    "last_updated": "2026-12-01T11:01:04.547Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of papers and selected technical blogs on Loop Models.",
@@ -658,11 +568,11 @@
       "id": 1219975226,
       "language": "Python",
       "license": "MIT",
-      "last_commit": "2026-11-29T14:34:27Z",
-      "open_issues": 0,
+      "last_commit": "2026-12-01T02:29:34Z",
+      "open_issues": 2,
       "owner": "huskydoge",
       "repo": "Awesome-Loop-Models",
-      "stars": 510,
+      "stars": 513,
       "topics": [
         "attractors",
         "awesome-list",
@@ -674,7 +584,7 @@
         "research-tool"
       ]
     },
-    "original_repository_sha": "a3c1e8556a6e9f0d1278b6ea6d32fd75972c75b5",
+    "original_repository_sha": "759c38f7ff598396a16812035767c2b8af000d0e",
     "enhanced_repository": "enhansome/enhansome-Awesome-Loop-Models",
     "enhanced_repository_description": null,
     "title": "Awesome Loop Models with stars"
