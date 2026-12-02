@@ -46,7 +46,7 @@
             "open_issues": 8,
             "owner": "locuslab",
             "repo": "deq",
-            "stars": 815,
+            "stars": 814,
             "topics": []
           },
           "first_seen": "2026-09-30T01:21:53.537Z"
@@ -75,7 +75,7 @@
         {
           "node_type": "item",
           "title": "RAFT: Recurrent All-Pairs Field Transforms for Optical Flow",
-          "description": "ECCV 2020 partial arXiv · Code ★4,129",
+          "description": "ECCV 2020 partial arXiv · Code ★4,130",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -235,7 +235,7 @@
             "open_issues": 1,
             "owner": "seal-rg",
             "repo": "recurrent-pretraining",
-            "stars": 1006,
+            "stars": 1007,
             "topics": [
               "llms",
               "pretraining",
@@ -248,7 +248,7 @@
         {
           "node_type": "item",
           "title": "Hierarchical Reasoning Model",
-          "description": "2025 hierarchical arXiv · Code ★12,673",
+          "description": "2025 hierarchical arXiv · Code ★12,675",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -261,7 +261,7 @@
             "open_issues": 75,
             "owner": "sapientinc",
             "repo": "HRM",
-            "stars": 12673,
+            "stars": 12675,
             "topics": [
               "brain-inspired-ai",
               "deep-learning",
@@ -345,12 +345,95 @@
       "title": "🌟 Start here"
     },
     {
+      "description": "A daily watch adds new arXiv papers. The browser has every paper and each day's briefing.",
+      "items": [
+        {
+          "node_type": "item",
+          "title": "arXiv · Code ★2",
+          "description": "Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents §7.2",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Official implementation of Shared Token Latents for Looped Transformers.",
+            "homepage": null,
+            "id": 1476409241,
+            "language": "Python",
+            "license": "Apache-2.0",
+            "last_commit": "2026-11-30T15:45:17Z",
+            "open_issues": 1,
+            "owner": "ddshif",
+            "repo": "TALA",
+            "stars": 4,
+            "topics": []
+          },
+          "first_seen": "2026-12-02T17:39:57.490Z"
+        },
+        {
+          "node_type": "item",
+          "title": "arXiv · Code ★1",
+          "description": "Meet the Future Halfway: Foresight-Guided Speculative Decoding for Looped Transformers §7.3",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Official code for \"Meet the Future Halfway: Foresight-Guided Speculative Decoding for Looped Transformers\". Training-free SGLang decoding for looped and recurrent LMs.",
+            "homepage": "https://openreview.net/forum?id=kwTFlHbCax",
+            "id": 1381605759,
+            "language": "Python",
+            "license": null,
+            "last_commit": "2026-12-01T06:21:50Z",
+            "open_issues": 0,
+            "owner": "whucs21Mzy",
+            "repo": "loopahead",
+            "stars": 1,
+            "topics": [
+              "huginn",
+              "inference-acceleration",
+              "llm-inference",
+              "loopahead",
+              "looped-transformers",
+              "ouro",
+              "pytorch",
+              "recurrent-language-models",
+              "recurrent-transformers",
+              "self-speculative-decoding",
+              "sglang",
+              "speculative-decoding",
+              "training-free"
+            ]
+          },
+          "first_seen": "2026-12-02T17:39:57.490Z"
+        },
+        {
+          "node_type": "item",
+          "title": "arXiv · Code ★10",
+          "description": "LoopVGGT: Training-Free Looped Vision Geometry Transformers §9.3",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Official implementation of the paper: Training-Free Looped Vision Geometry Transformers",
+            "homepage": "https://visionary-laboratory.github.io/LoopVGGT/",
+            "id": 1467583184,
+            "language": "Python",
+            "license": "MIT",
+            "last_commit": "2026-12-02T10:01:09Z",
+            "open_issues": 1,
+            "owner": "Visionary-Laboratory",
+            "repo": "LoopVGGT",
+            "stars": 17,
+            "topics": []
+          },
+          "first_seen": "2026-12-02T17:39:57.490Z"
+        }
+      ],
+      "title": "🆕 Latest additions"
+    },
+    {
       "description": null,
       "items": [
         {
           "node_type": "item",
           "title": "ALBERT: A Lite BERT for Self-supervised Learning of Language Representations",
-          "description": "ICLR 2020 9,034 arXiv · Code ★3,276",
+          "description": "ICLR 2020 9,050 arXiv · Code ★3,276",
           "children": [],
           "repo_info": {
             "archived": true,
@@ -371,7 +454,7 @@
         {
           "node_type": "item",
           "title": "RAFT: Recurrent All-Pairs Field Transforms for Optical Flow",
-          "description": "ECCV 2020 5,021 arXiv · Code ★4,129",
+          "description": "ECCV 2020 5,045 arXiv · Code ★4,130",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -392,7 +475,7 @@
         {
           "node_type": "item",
           "title": "Universal Transformers",
-          "description": "ICLR 2019 1,279 arXiv · Code ★17,475",
+          "description": "ICLR 2019 1,291 arXiv · Code ★17,475",
           "children": [],
           "repo_info": {
             "archived": true,
@@ -419,7 +502,7 @@
         {
           "node_type": "item",
           "title": "Deep Equilibrium Models",
-          "description": "NeurIPS 2019 1,125 arXiv · Code ★815",
+          "description": "NeurIPS 2019 1,130 arXiv · Code ★815",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -432,7 +515,7 @@
             "open_issues": 8,
             "owner": "locuslab",
             "repo": "deq",
-            "stars": 815,
+            "stars": 814,
             "topics": []
           },
           "first_seen": "2026-09-30T01:21:53.537Z"
@@ -440,7 +523,7 @@
         {
           "node_type": "item",
           "title": "🌟 Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach",
-          "description": "NeurIPS 2025 640 arXiv · Code ★1,006 · HF",
+          "description": "NeurIPS 2025 646 arXiv · Code ★1,006 · HF",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -453,7 +536,7 @@
             "open_issues": 1,
             "owner": "seal-rg",
             "repo": "recurrent-pretraining",
-            "stars": 1006,
+            "stars": 1007,
             "topics": [
               "llms",
               "pretraining",
@@ -466,7 +549,7 @@
         {
           "node_type": "item",
           "title": "Neural GPUs Learn Algorithms",
-          "description": "ICLR 2016 418 arXiv · Code ★144",
+          "description": "ICLR 2016 419 arXiv · Code ★144",
           "children": [],
           "repo_info": {
             "archived": true,
@@ -560,7 +643,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T11:01:04.547Z",
+    "last_updated": "2026-12-02T17:39:57.490Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of papers and selected technical blogs on Loop Models.",
@@ -568,11 +651,11 @@
       "id": 1219975226,
       "language": "Python",
       "license": "MIT",
-      "last_commit": "2026-12-01T02:29:34Z",
-      "open_issues": 2,
+      "last_commit": "2026-12-02T17:15:21Z",
+      "open_issues": 1,
       "owner": "huskydoge",
       "repo": "Awesome-Loop-Models",
-      "stars": 513,
+      "stars": 517,
       "topics": [
         "attractors",
         "awesome-list",
@@ -584,7 +667,7 @@
         "research-tool"
       ]
     },
-    "original_repository_sha": "759c38f7ff598396a16812035767c2b8af000d0e",
+    "original_repository_sha": "0111daa9b64a300e221c7a12bee49f01cefbb002",
     "enhanced_repository": "enhansome/enhansome-Awesome-Loop-Models",
     "enhanced_repository_description": null,
     "title": "Awesome Loop Models with stars"
